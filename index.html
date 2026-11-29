@@ -7,24 +7,90 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <header>
     <h1>Bem-vindo ao Fã Club da Franci!</h1>
     <h2>Seja bem-vindo!</h2>
     <p>Este é o lugar perfeito para os fãs da Franci se reunirem, compartilharem suas experiências e amar ela!</p>
 
+        <nav>
+            <a href="#galeria">Galeria</a>
+            <a href="#sobre">Conheça a Franci</a>
+            <a href="#critica">Por que ela é especial</a>
+            <a href="#calculadora">Calculadora</a>
+        </nav>
+    </header>
+
     <main>
         <div id="galeria">
-            <img id="foto-principal" class="imagens-franci" src="img/franci com a dona.JPG" alt="foto da frente 1">
-            <img class="imagens-franci" src="img/franci olhos grandes.JPG" alt="foto da frente 2">
-            <img class="imagens-franci" src="img/franci no carro.JPG" alt="foto da frente 3">
-            <img class="imagens-franci" src="img/franci despenteada.jpg" alt="foto da frente 4">
-            <img class="imagens-franci" src="img/franci de lado na cama .jpg" alt="foto da frente 5">
+            <img id="foto-principal" class="imagens-franci" src="img/franci com a dona.JPG" alt="Franci no colo da dona, olhando para o lado com a língua para fora">
+            <img class="imagens-franci" src="img/franci olhos grandes.JPG" alt="Franci olhando para cima com dois lacinhos rosa na cabeça">
+            <img class="imagens-franci" src="img/franci no carro.JPG" alt="Franci sentada no banco do carro, de boca aberta">
+            <img class="imagens-franci" src="img/franci despenteada.jpg" alt="Franci de roupinha azul com bolinhas, deitada num tapete">
+            <img class="imagens-franci" src="img/franci de lado na cama .jpg" alt="Franci deitada de lado na cama, com um lacinho rosa">
         </div>
-        
+
+        <section id="sobre">
+            <h2>Conheça a Franci</h2>
+            <img class="imagens-franci" src="img/franci lacinho laranja.jpg" alt="Franci deitada na cama com um lacinho laranja e verde na cabeça">
+            <p>A Franci é a cachorrinha mais mimada da casa. Ela adora carinho, colo e uma boa soneca, mas também tem seu lado aventureiro.</p>
+
+            <h3>O que a Franci mais ama</h3>
+            <ul>
+                <li>Dormir na cama da dona;</li>
+                <li>Tirar uma soneca no sofá;</li>
+                <li>Passear de carro;</li>
+                <li>Brincar lá fora com a sua amiga;</li>
+                <li>Usar lacinhos coloridos;</li>
+                <li>Se esconder dentro do guarda-roupa.</li>
+            </ul>
+        </section>
+
         <section id="critica">
             <h2>O que torna a Franci especial?</h2>
             <p>A Franci é uma cachorra incrível, cheia de fofura e carisma. Ela inspira todos ao seu redor com seu afeto, dengo e amor.</p>
             <p>Seus fãs a admiram não apenas por suas habilidades, mas também por sua personalidade cativante e seu coração generoso.</p>
             <p>Assinado: Fã </p>
         </section>
+
+        <section id="calculadora">
+            <h2>Quantos anos humanos tem o seu cachorro?</h2>
+            <p>Preencha os dados abaixo e descubra a idade do seu cão em anos humanos, assim como a Franci!</p>
+
+            <!-- novalidate: quem confere os dados é o JavaScript -->
+            <form id="form-idade" novalidate>
+                <div class="campo">
+                    <label for="nome-cao">Nome do cachorro</label>
+                    <input type="text" id="nome-cao" name="nome-cao" placeholder="Ex.: Franci">
+                </div>
+
+                <div class="campo">
+                    <label for="idade-cao">Idade do cachorro (em anos)</label>
+                    <input type="number" id="idade-cao" name="idade-cao" min="0.1" max="30" step="0.1" placeholder="Ex.: 3 ou 1.5">
+                </div>
+
+                <div class="campo">
+                    <label for="porte-cao">Porte do cachorro</label>
+                    <select id="porte-cao" name="porte-cao">
+                        <option value="">Selecione...</option>
+                        <option value="pequeno">Pequeno (até 10 kg)</option>
+                        <option value="medio">Médio (de 10 a 25 kg)</option>
+                        <option value="grande">Grande (mais de 25 kg)</option>
+                    </select>
+                </div>
+
+                <button type="submit">Calcular</button>
+            </form>
+
+            <p id="mensagem" role="alert"></p>
+            <p id="resultado" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Fotos: acervo pessoal da dona da Franci.</p>
+        <p>&copy; todos os direitos reservados. Produção de Nathália Vieira</p>
+    </footer>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
